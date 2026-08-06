@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Doğum Günün Kutlu Olsun Aşkım ❤️</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Great+Vibes&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+
+
+<style>
+
+
+*{
+
+margin:0;
+padding:0;
+
+box-sizing:border-box;
+
+-webkit-tap-highlight-color:transparent;
+
+}
+
+
+
+body{
+
+width:100vw;
+
+height:100vh;
+
+overflow:hidden;
+
+
+background:
+
+radial-gradient(circle at top,#b22222,#450000 70%);
+
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+
+font-family:'Playfair Display',serif;
+
+color:white;
+
+}
+
+
+
+/* EKRANLAR */
+
+
+.screen{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+
+transition:1s ease;
+
+}
+
+
+
+.hidden{
+
+opacity:0;
+
+visibility:hidden;
+
+transform:scale(.9);
+
+}
+
+
+
+/* BAŞLIK */
+
+
+.title{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:48px;
+
+
+width:100%;
+
+max-width:95vw;
+
+
+text-align:center;
+
+
+margin-bottom:10px;
+
+
+line-height:1.2;
+
+
+text-shadow:
+
+0 0 20px rgba(255,215,150,.8);
+
+
+}
+
+
+
+.title::after{
+
+
+content:"❤️";
+
+
+display:block;
+
+
+font-size:30px;
+
+
+margin-top:8px;
+
+
+}
+
+
+
+
+/* ZARF */
+
+
+.envelope{
+
+
+width:320px;
+
+
+height:215px;
+
+
+background:#a91616;
+
+
+position:relative;
+
+
+border-radius:12px;
+
+
+cursor:pointer;
+
+
+box-shadow:
+
+
+0 25px 50px rgba(0,0,0,.55);
+
+
+transition:.5s;
+
+
+}
+
+
+
+.envelope:hover{
+
+
+transform:translateY(-8px);
+
+
+}
+
+
+
+
+.flap{
+
+
+position:absolute;
+
+
+top:0;
+
+left:0;
+
+
+border-left:160px solid transparent;
+
+border-right:160px solid transparent;
+
+
+border-top:110px solid #801010;
+
+
+transform-origin:top;
+
+
+transition:1s;
+
+
+z-index:4;
+
+
+}
+
+
+
+
+.envelope.open .flap{
+
+
+transform:rotateX(180deg);
+
+
+}
+
+
+
+
+.pocket{
+
+
+position:absolute;
+
+
+bottom:0;
+
+
+left:0;
+
+
+border-left:160px solid transparent;
+
+
+border-right:160px solid transparent;
+
+
+border-bottom:120px solid #c12222;
+
+
+z-index:3;
+
+
+}
+
+
+
+
+.seal{
+
+
+position:absolute;
+
+
+top:82px;
+
+
+left:132px;
+
+
+width:56px;
+
+
+height:56px;
+
+
+border-radius:50%;
+
+
+
+background:
+
+radial-gradient(circle,#ffe98a,#b8860b);
+
+
+
+display:flex;
+
+
+align-items:center;
+
+
+justify-content:center;
+
+
+
+z-index:5;
+
+
+
+box-shadow:
+
+0 5px 15px rgba(0,0,0,.5);
+
+
+}
+
+
+
+
+.seal::after{
+
+
+content:"❤️";
+
+
+font-size:22px;
+
+
+}
+
+
+
+.tap{
+
+
+margin-top:30px;
+
+
+font-size:14px;
+
+
+opacity:.85;
+
+
+font-style:italic;
+
+
+}
+
+
+
+/* MEKTUP */
+
+
+#letterScreen{
+
+
+padding:20px;
+
+
+}
+
+
+
+.letter{
+
+
+width:90%;
+
+
+max-width:650px;
+
+
+height:82vh;
+
+
+
+background:
+
+
+linear-gradient(
+
+135deg,
+
+#fff8e8,
+
+#ead2a5
+
+);
+
+
+
+color:#402515;
+
+
+
+padding:40px;
+
+
+
+border-radius:8px;
+
+
+
+overflow-y:auto;
+
+
+
+box-shadow:
+
+
+0 25px 60px rgba(0,0,0,.6);
+
+
+
+border:3px solid rgba(212,175,55,.7);
+
+
+
+animation:openPaper 1s ease;
+
+
+
+}
+
+
+
+@keyframes openPaper{
+
+
+from{
+
+
+opacity:0;
+
+
+transform:
+
+scale(.75)
+
+rotateX(40deg);
+
+
+}
+
+
+
+to{
+
+
+opacity:1;
+
+
+transform:
+
+scale(1);
+
+
+}
+
+
+
+}
+.letter-title{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:45px;
+
+
+text-align:center;
+
+
+color:#8b0000;
+
+
+margin-bottom:30px;
+
+
+}
+
+
+
+
+#letterText{
+
+
+font-family:'Caveat',cursive;
+
+
+font-size:28px;
+
+
+line-height:1.35;
+
+
+white-space:pre-line;
+
+
+}
+
+
+
+
+.final{
+
+
+margin-top:40px;
+
+
+text-align:center;
+
+
+font-family:'Playfair Display',serif;
+
+
+font-size:32px;
+
+
+font-weight:bold;
+
+
+line-height:1.5;
+
+
+color:#8b0000;
+
+
+text-shadow:
+
+
+0 2px 8px rgba(139,0,0,.25);
+
+
+}
+
+
+
+.final div:last-child{
+
+
+font-family:'Great Vibes',cursive;
+
+
+font-size:30px;
+
+
+font-weight:normal;
+
+
+}
+
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<!-- ZARF EKRANI -->
+
+
+<div class="screen" id="envelopeScreen">
+
+
+
+<div class="title">
+
+Happy Birthday My Love
+
+</div>
+
+
+
+
+<div class="envelope" onclick="openLetter()">
+
+
+
+<div class="flap"></div>
+
+
+<div class="seal"></div>
+
+
+<div class="pocket"></div>
+
+
+</div>
+
+
+
+<div class="tap">
+
+Mektubu açmak için dokun 💌
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<!-- MEKTUP EKRANI -->
+
+
+<div class="screen hidden" id="letterScreen">
+
+
+
+<div class="letter">
+
+
+
+<div class="letter-title">
+
+Sana Mektubum ❤️
+
+</div>
+
+
+
+
+<div id="letterText"></div>
+
+
+
+
+<div class="final" id="finalText"></div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<script>
+
+
+
+const letterText = `
+
+Eğer bir gün benden gerçekten soğursan,
+sana kendimi sevdirmeyi beceremezsem,
+ne bileyim istemezsen beni bunu bilmeni istiyorum.
+
+
+Kimse bilmese de seni kendi canımdan çok seviyorum.
+
+
+Şu an böyle, ileride de böyle olacak.
+Seni sevdiğim kadar kimseyi sevmeyeceğim.
+
+
+Birlikte kurduğumuz hayalleri başkasıyla yaşayamam.
+
+
+Şu ana kadar hayatımda kim geldi kim geçti,
+inan umrumda değil.
+
+
+Şu hayatta tek şansım var;
+senin benim hayatıma girmiş olman.
+
+
+Artık tek isteğim seninle yaşlanmak,
+seninle yaşamak.
+
+
+Bitanem...
+
+
+Belki her şey mükemmel değil,
+belki her zaman kolay da değil.
+
+
+Ama seninle olunca her şeyin üstesinden gelebileceğimi hissediyorum.
+
+
+Çünkü bazı insanlar sadece hayatına girmez,
+hayatının en güzel parçası olur.
+
+
+Senin gibi...
+
+
+İyi ki varsın,
+iyi ki benimlesin sevgilim.
+
+
+Seni çok seviyorum.
+
+
+Kalbime ritim veren bir gülüşün,
+hayatıma renk katan bir bakışın var.
+
+
+Sen söyle...
+Nasıl sevmeyeyim seni Nisammm, aşkım 🥰
+
+
+Ben aşk nedir bilmem...
+
+
+Ama son nefesimi seninle vermek isterim.
+
+
+Seninle yaşayıp,
+seninle yaşlanmayı isterim.
+
+
+Ben aşk nedir bilmem,
+ama bir tek beni gör,
+bir tek beni duy isterim.
+
+
+Ben aşk nedir bilmem,
+ama çıktığım her yolda seni bulmak isterim.
+
+
+Bulduğum her yolda seni görmek,
+gördüğüm her satırda seni okumak isterim.
+
+
+Ben aşk nedir bilmem...
+
+
+Ama bir seni bilirim.
+
+
+Galiba aşk sensin.
+
+
+Ve ben aşka aşığım...
+
+`;
+
+
+
+
+
+function openLetter(){
+
+
+const envelope=document.querySelector(".envelope");
+
+
+envelope.classList.add("open");
+
+
+
+setTimeout(()=>{
+
+
+document.getElementById("envelopeScreen")
+
+.classList.add("hidden");
+
+
+
+document.getElementById("letterScreen")
+
+.classList.remove("hidden");
+
+
+
+showLetter();
+
+
+
+},1200);
+
+
+
+}
+
+
+
+
+
+function showLetter(){
+
+
+const textBox=document.getElementById("letterText");
+
+
+textBox.innerHTML=letterText;
+
+
+
+setTimeout(()=>{
+
+
+document.getElementById("finalText").innerHTML=
+
+`
+
+<div>
+DOĞUM GÜNÜN KUTLU OLSUN AŞKIM ❤️
+</div>
+
+<div>
+Nice beraber senelere 💓
+</div>
+
+`;
+
+
+
+},500);
+
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
